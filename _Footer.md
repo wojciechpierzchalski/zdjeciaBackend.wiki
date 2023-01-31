@@ -9,7 +9,7 @@ https://visualstudio.microsoft.com/pl/vs/community/
 
 # Instrukcja
 
-### 1. Pobierz w formie ZIP (lub za pomocą sklonowania repozytorium) 
+### 1. Pobierz to repozytorium w formie ZIP (lub za pomocą sklonowania repozytorium) 
 ### 2. Utwórz bazę danych o nazwie "PhotoDB" w oprogramowaniu Microsoft SQL Server Management Studio 18 (Utwórz query "Create Database PhotoDB" i wykonaj go (F5))
 ### 3. Przekopiuj treść pliku "tworzenie tabeli do bazy danych" do utworzonego w kroku 2 query i wykonaj go
 ### 4. Uruchom rozwiązanie "PhotosServer.sln" znajdujące się w "\zdjeciaBackend\zdjecia"
