@@ -1,4 +1,4 @@
-#Potrzebne oprogramowanie:
+# Potrzebne oprogramowanie:
 
 ### Microsoft SQL Server Management Studio 18
 https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms?view=sql-server-ver16
